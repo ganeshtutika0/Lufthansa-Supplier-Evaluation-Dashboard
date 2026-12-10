@@ -17,8 +17,29 @@ The analysis focuses on understanding major lifecycle cost components, evaluatin
 To respect confidentiality requirements, the GitHub version uses **dummy/synthetic data** created solely for demonstration purposes. No confidential Lufthansa Aviation Training data is included.
 
 ---
+## 3. Dashboard Screenshots
 
-## 3. Technology Stack
+### Executive Overview
+
+The Executive Overview provides a consolidated view of supplier TCO, purchase cost, downtime, utilization, cost breakdown, and cost-per-hour KPIs.
+
+![Executive Overview](https://github.com/ganeshtutika0/Lufthansa-Supplier-Evaluation-Dashboard/blob/main/Executive%20Overview.png)
+
+---
+
+### Lifecycle Trend
+
+The Lifecycle Trend page provides a year-by-year view of downtime-related costs and supplier comparison.
+
+---
+
+### Risk & Sensitivity Analysis
+
+The Risk & Sensitivity Analysis page demonstrates the impact of changing downtime assumptions on adjusted TCO.
+
+![Risk & Sensitivity Analysis](https://github.com/ganeshtutika0/Lufthansa-Supplier-Evaluation-Dashboard/blob/main/Risk%20and%20sensitivity%20analysis.png)
+
+## 4. Technology Stack
 
 - Power BI
 - Power Query (data preparation and transformation)
@@ -28,7 +49,7 @@ To respect confidentiality requirements, the GitHub version uses **dummy/synthet
 
 ---
 
-## 4. Data Source
+## 5. Data Source
 
 The original business context relates to confidential internal data used during my internship at Lufthansa Aviation Training.
 
@@ -53,7 +74,7 @@ The suppliers represented in the demonstration dashboard are:
 
 ---
 
-## 5. Features & Highlights
+## 6. Features & Highlights
 
 ### Business Problem
 
@@ -132,27 +153,6 @@ The approach demonstrates how **Power BI, DAX, and interactive data visualizatio
 
 ---
 
-## 6. Dashboard Screenshots
-
-### Executive Overview
-
-The Executive Overview provides a consolidated view of supplier TCO, purchase cost, downtime, utilization, cost breakdown, and cost-per-hour KPIs.
-
-![Executive Overview](https://github.com/ganeshtutika0/Lufthansa-Supplier-Evaluation-Dashboard/blob/main/Executive%20Overview.png)
-
----
-
-### Lifecycle Trend
-
-The Lifecycle Trend page provides a year-by-year view of downtime-related costs and supplier comparison.
-
----
-
-### Risk & Sensitivity Analysis
-
-The Risk & Sensitivity Analysis page demonstrates the impact of changing downtime assumptions on adjusted TCO.
-
-![Risk & Sensitivity Analysis](https://github.com/ganeshtutika0/Lufthansa-Supplier-Evaluation-Dashboard/blob/main/Risk%20and%20sensitivity%20analysis.png)
 
 ---
 
